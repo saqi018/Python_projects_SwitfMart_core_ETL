@@ -1,0 +1,101 @@
+order_id,customer_name,hub_id,order_amount,status,order_date
+ORD-1001,,Hub-1,1360.38,Pending,2026-12-21
+ORD-1002,zainab_r,,6083.33,Delivered,05-12-2026
+ORD-1003,Bilal Tariq,Hub-1,6822.29,DELIVERED ,10-12-2026
+ORD-1004,Bilal Tariq, HUB-3 ,,unknown,03/12/2026
+ORD-1005,zainab_r, HUB-3 ,557.0,delivered,01-12-2026
+ORD-1006,Ayesha Noor,hub-2,-117,unknown,07-12-2026
+ORD-1007,SANA AHMED,Hub-1,N/A,Cancelled,19-12-2026
+ORD-1008,zainab_r,hub-2,1802.21,delivered,15-12-2026
+ORD-1009,  ali khan , HUB-3 ,5664.23,delivered,2026-12-04
+ORD-1010,  ali khan ,,,Pending,01/12/2026
+ORD-1011,  ali khan ,hub-2,1104.2,Cancelled,2026-12-20
+ORD-1011,Ayesha Noor, HUB-3 ,N/A,Delivered,13-12-2026
+ORD-1013,,Hub-1,3305.26,DELIVERED ,2026-12-16
+ORD-1014,zainab_r,Hub-1,6796.81,unknown,08-12-2026
+ORD-1015,Bilal Tariq,Hub-1,6851.36,DELIVERED ,09-12-2026
+ORD-1016,  ali khan ,Hub-1,7964.32,Pending,11/12/2026
+ORD-1017,Bilal Tariq,Hub-1,3263.8,DELIVERED ,02-12-2026
+ORD-1018,  ali khan ,Hub-1,861.77,Pending,11-12-2026
+ORD-1019,Ayesha Noor,Hub-1,5848.66,Cancelled,10/12/2026
+ORD-1020,  usman ,Hub-1,739.63,unknown,2026-12-15
+ORD-1021,  ali khan ,hub-2,2625.21,Delivered,01-12-2026
+ORD-1022,  usman ,,3073.1,delivered,2026-12-05
+ORD-1023,, HUB-3 ,3661.44,delivered,03-12-2026
+ORD-1023,SANA AHMED,Hub-1,N/A,Pending,20-12-2026
+ORD-1025,Bilal Tariq, HUB-3 ,8282.07,DELIVERED ,20-12-2026
+ORD-1026,zainab_r,hub-2,8116.12,Delivered,10-12-2026
+ORD-1027,zainab_r,Hub-1,6357.54,unknown,05/12/2026
+ORD-1028,SANA AHMED,Hub-1,2403.85,unknown,13/12/2026
+ORD-1029,  ali khan , HUB-3 ,1182.13,DELIVERED ,2026-12-01
+ORD-1030,  ali khan ,,7716.94,delivered,17/12/2026
+ORD-1031,  ali khan , HUB-3 ,6966.8,delivered,2026-12-16
+ORD-1032,,,5124.94,Delivered,invalid-date
+ORD-1033,Bilal Tariq,,8078.9,DELIVERED ,15/12/2026
+ORD-1034,Bilal Tariq, HUB-3 ,4704.9,DELIVERED ,05-12-2026
+ORD-1035,  usman ,Hub-1,583.18,DELIVERED ,01-12-2026
+ORD-1035,zainab_r,hub-2,3947.48,unknown,08/12/2026
+ORD-1037,SANA AHMED,Hub-1,2351.74,DELIVERED ,02/12/2026
+ORD-1038,,hub-2,1108.5,Cancelled,13/12/2026
+ORD-1039,Bilal Tariq,Hub-1,813.89,delivered,21/12/2026
+ORD-1040,zainab_r, HUB-3 ,588.78,Cancelled,17-12-2026
+ORD-1041,zainab_r,Hub-1,6076.7,unknown,2026-12-17
+ORD-1042,zainab_r,,7192.22,unknown,19-12-2026
+ORD-1043,,,1661.83,delivered,01-12-2026
+ORD-1044,  usman ,hub-2,8171.67,Cancelled,13/12/2026
+ORD-1045,,hub-2,N/A,Delivered,2026-12-06
+ORD-1046,  ali khan ,hub-2,1474.79,Delivered,14-12-2026
+ORD-1047,Ayesha Noor,Hub-1,-849,Delivered,05-12-2026
+ORD-1047,Bilal Tariq, HUB-3 ,3302.69,DELIVERED ,2026-12-19
+ORD-1049,  usman , HUB-3 ,,Cancelled,14-12-2026
+ORD-1050,  ali khan ,Hub-1,2877.77,Pending,2026-12-14
+ORD-1051,Bilal Tariq,hub-2,2852.22,delivered,14-12-2026
+ORD-1052,,Hub-1,2214.79,unknown,03/12/2026
+ORD-1053,  usman , HUB-3 ,-102,DELIVERED ,08-12-2026
+ORD-1054,, HUB-3 ,N/A,Pending,2026-12-19
+ORD-1055,  ali khan ,Hub-1,3916.76,delivered,20-12-2026
+ORD-1056,Ayesha Noor,hub-2,,delivered,2026-12-12
+ORD-1057,Ayesha Noor,Hub-1,4726.64,unknown,02/12/2026
+ORD-1058,Ayesha Noor,Hub-1,672.51,Delivered,2026-12-07
+ORD-1059,Bilal Tariq,Hub-1,3084.48,unknown,05-12-2026
+ORD-1059,  ali khan , HUB-3 ,3536.35,DELIVERED ,2026-12-18
+ORD-1061,Ayesha Noor,hub-2,1729.89,DELIVERED ,2026-12-12
+ORD-1062,SANA AHMED,hub-2,6898.22,delivered,invalid-date
+ORD-1063,Bilal Tariq,Hub-1,4355.09,Delivered,2026-12-17
+ORD-1064,  usman ,Hub-1,4779.91,DELIVERED ,2026-12-19
+ORD-1065,Ayesha Noor,hub-2,1400.26,unknown,19-12-2026
+ORD-1066,  usman , HUB-3 ,2787.24,unknown,10-12-2026
+ORD-1067,SANA AHMED,,2429.61,Pending,14/12/2026
+ORD-1068,zainab_r, HUB-3 ,2923.97,DELIVERED ,2026-12-13
+ORD-1069,  ali khan ,Hub-1,2104.27,Cancelled,05-12-2026
+ORD-1070,  ali khan ,,6691.68,Delivered,18/12/2026
+ORD-1071,  ali khan , HUB-3 ,4327.69,DELIVERED ,2026-12-16
+ORD-1071,SANA AHMED,hub-2,N/A,Pending,19/12/2026
+ORD-1073,,,6077.26,DELIVERED ,06-12-2026
+ORD-1074,SANA AHMED,Hub-1,,Cancelled,11-12-2026
+ORD-1075,, HUB-3 ,N/A,Delivered,13-12-2026
+ORD-1076,SANA AHMED,Hub-1,8409.52,unknown,2026-12-01
+ORD-1077,Ayesha Noor,Hub-1,5622.11,delivered,2026-12-19
+ORD-1078,  ali khan ,,-148,unknown,2026-12-18
+ORD-1079,zainab_r,Hub-1,5929.13,unknown,04/12/2026
+ORD-1080,, HUB-3 ,1209.4,delivered,08/12/2026
+ORD-1081,  usman ,,8196.59,delivered,16/12/2026
+ORD-1082,SANA AHMED,,N/A,delivered,04-12-2026
+ORD-1083,,hub-2,5559.61,delivered,11-12-2026
+ORD-1083,,Hub-1,1332.96,Cancelled,2026-12-12
+ORD-1085,Ayesha Noor, HUB-3 ,5201.47,Delivered,2026-12-10
+ORD-1086,Bilal Tariq,Hub-1,,unknown,01/12/2026
+ORD-1087,Bilal Tariq, HUB-3 ,8491.13,Cancelled,2026-12-08
+ORD-1088,  usman ,hub-2,,unknown,2026-12-18
+ORD-1089,  ali khan ,Hub-1,5837.8,Cancelled,01/12/2026
+ORD-1090,  ali khan ,Hub-1,4461.71,unknown,2026-12-05
+ORD-1091,Ayesha Noor,,-685,DELIVERED ,2026-12-21
+ORD-1092,  usman ,Hub-1,4830.27,delivered,2026-12-12
+ORD-1093,,Hub-1,2851.54,delivered,12-12-2026
+ORD-1094,zainab_r,,-631,unknown,08-12-2026
+ORD-1095,  usman ,Hub-1,6297.77,DELIVERED ,14/12/2026
+ORD-1095,Bilal Tariq, HUB-3 ,4650.22,unknown,invalid-date
+ORD-1097,  ali khan ,Hub-1,1041.33,Pending,2026-12-13
+ORD-1098,zainab_r,Hub-1,-496,unknown,03-12-2026
+ORD-1099,  ali khan ,,1567.12,DELIVERED ,2026-12-09
+ORD-1100,  ali khan ,Hub-1,5015.54,Cancelled,12/12/2026
